@@ -2,6 +2,8 @@
 
 本文件记录 `ws-terminal-sim` 实际使用的 Weiss Schwarz 终端回合模型，以及它与 Trial_WS_Simulator 的关系。目的是让后续维护者知道“哪些是规则、哪些是假设”。
 
+> 模拟器作者与来源：[Sillyslark/Trial_WS_Simulator](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file)（上游说明标注 Python 3.11.4、MIT）。`ws-terminal-sim` 只是借用其结算核心封装本构筑的模型；下面出现的 `E:\tool\...` 是作者本机的一份部署路径，不是上游下载地址。
+
 ## 1. 终端回合的规则骨架
 
 ### 1.1 攻击与触发检查

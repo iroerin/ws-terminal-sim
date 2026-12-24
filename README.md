@@ -36,7 +36,7 @@
 
 - **Python 3.11+**（实测 3.12.3；脚本只用标准库，**无需 `pip install`**）。
 - **Node.js**（解码 U-CLIMAX 卡组时需要；实测 v24，仓库带内置解码脚本，无需安装 npm 依赖）。本机若 `node.exe` 不在 PATH，可用 `--node` 指定其完整路径。
-- **Trial_WS_Simulator 的 Python 结算核心**：精确 profile 需要 `Trial_WS_Simulator_Re_0.1` 目录（包含 `core/`、`simulator/` 等）。这个目录属于第三方模拟器发行包，**不在本仓库中，也不能由 `pip` 安装**。请先合法取得它；命令中用 `--sim-root` 指向该目录。其脚本内的默认路径只是作者机器上的位置，换机器时不要依赖默认值。
+- **Trial_WS_Simulator 的 Python 结算核心**：精确 profile 需要一个包含 `core/`、`simulator/` 的模拟器核心目录（本机部署为 `Trial_WS_Simulator_Re_0.1`）。请先到作者 [Sillyslark/Trial_WS_Simulator](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file) 的仓库，按 README 的说明下载并解压对应版本；也可以在该页面选择 **Code → Download ZIP**，或 `git clone https://github.com/Sillyslark/Trial_WS_Simulator.git`。这个目录**不在本仓库中，也不能由 `pip` 安装**；命令中用 `--sim-root` 指向解压后的核心目录（即其中直接有 `core/`、`simulator/` 的那层）。其脚本内的默认路径只是作者机器上的位置，换机器时不要依赖默认值。
 - 只运行早期抽牌补充或已有 JSON 重新渲染图鉴时不需要启动模拟器，只需要 Python 和已有报告 JSON。
 
 ### 安装为 DSH 技能
@@ -231,4 +231,4 @@ ws-terminal-sim/
 
 仓库不包含私有对局记录、浏览器配置、个人报告缓存或模拟器可执行文件。卡图已随仓库缓存，生成一次约 3–4 MB 的独立 HTML；图片和脚本全部内嵌，断网也能打开、点开卡图查看效果。
 
-> **关于 Trial_WS_Simulator**：该核心由第三方发布者提供，本仓库仅调用它计算卡效与伤害，不附带重新分发其可执行文件或完整源码。若你需要从头安装，请先从发布者处取得对应版本并确认许可；缺少该目录时，解码与通用印刷数值参考仍可运行，但三套精确 profile 的终端伤害不能计算。
+> **关于 Trial_WS_Simulator**：模拟器核心的作者是 [Sillyslark](https://github.com/Sillyslark)，源码、说明与下载入口请到 [Trial_WS_Simulator 官方仓库](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file) 查看（作者说明其使用 Python 3.11.4，采用 MIT 许可）。本仓库只是调用它计算卡效与伤害，**不冒称作者，也不附带重新分发其可执行文件或完整源码**。若你需要从头安装，请从作者仓库取得对应版本并遵守许可；缺少该目录时，解码与通用印刷数值参考仍可运行，但三套精确 profile 的终端伤害不能计算。

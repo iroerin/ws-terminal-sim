@@ -36,7 +36,7 @@
 
 - **Python 3.11+**（实测 3.12.3；脚本只用标准库，**无需 `pip install`**）。
 - **Node.js**（解码 U-CLIMAX 卡组时需要；实测 v24，仓库带内置解码脚本，无需安装 npm 依赖）。本机若 `node.exe` 不在 PATH，可用 `--node` 指定其完整路径。
-- **Trial_WS_Simulator 的 Python 结算核心**：精确 profile 需要一个包含 `core/`、`simulator/` 的模拟器核心目录（本机部署为 `Trial_WS_Simulator_Re_0.1`）。请先到作者 [Sillyslark/Trial_WS_Simulator](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file) 的仓库，按 README 的说明下载并解压对应版本；也可以在该页面选择 **Code → Download ZIP**，或 `git clone https://github.com/Sillyslark/Trial_WS_Simulator.git`。这个目录**不在本仓库中，也不能由 `pip` 安装**；命令中用 `--sim-root` 指向解压后的核心目录（即其中直接有 `core/`、`simulator/` 的那层）。其脚本内的默认路径只是作者机器上的位置，换机器时不要依赖默认值。
+- **Trial_WS_Simulator 的 Python 结算核心**：精确 profile 需要一个包含 `core/`、`simulator/` 的模拟器核心目录（本机部署为 `Trial_WS_Simulator_Re_0.1`）。请先访问作者 [Sillyslark/Trial_WS_Simulator](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file) 的仓库，在该页面选择 **Code → Download ZIP** 并解压，或执行 `git clone https://github.com/Sillyslark/Trial_WS_Simulator.git`；上游 README 标注的 Python 版本为 3.11.4、项目采用 MIT 许可。这个目录**不在本仓库中，也不能由 `pip` 安装**；命令中用 `--sim-root` 指向解压后的核心目录（即其中直接有 `core/`、`simulator/` 的那层）。其脚本内的默认路径只是作者机器上的位置，换机器时不要依赖默认值。
 - 只运行早期抽牌补充或已有 JSON 重新渲染图鉴时不需要启动模拟器，只需要 Python 和已有报告 JSON。
 
 ### 安装为 DSH 技能

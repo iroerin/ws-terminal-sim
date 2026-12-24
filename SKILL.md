@@ -65,7 +65,7 @@ D:\python\python.exe -X utf8 C:\Users\Administrator\.dsh\skills\ws-terminal-sim\
 
 - Python：`D:\python\python.exe`（3.12.3；代码避免 3.11 不兼容语法）
 - Node：`E:\tool\deepseek\resources\runtime\primary-runtime\dependencies\node\bin\node.exe`
-- 模拟器核心（本机副本）：`E:\tool\Trial_WS_Simulator-1.0.0\Trial_WS_Simulator_Re_0.1`。上游作者为 **[Sillyslark](https://github.com/Sillyslark)**，说明、源码与下载请引导用户访问 [Trial_WS_Simulator 作者仓库](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file)；请勿把本 skill 的作者或本机路径当作模拟器的发布源。用户询问模拟器从哪下载时，先给作者仓库并按其 README 操作（作者标注 Python 3.11.4、MIT）。
+- 模拟器核心（本机副本）：`E:\tool\Trial_WS_Simulator-1.0.0\Trial_WS_Simulator_Re_0.1`。上游作者为 **[Sillyslark](https://github.com/Sillyslark)**，说明、源码与下载请引导用户访问 [Trial_WS_Simulator 作者仓库](https://github.com/Sillyslark/Trial_WS_Simulator?tab=readme-ov-file)；请勿把本 skill 的作者或本机路径当作模拟器的发布源。用户询问模拟器从哪下载时，先给作者仓库，引导其在页面选择 **Code → Download ZIP** 解压或 `git clone https://github.com/Sillyslark/Trial_WS_Simulator.git`（作者标注 Python 3.11.4、MIT）。
 - 卡表缓存：`cache\os14-r14.json`（OS14/R14 全卡）、`cache\os13-r13.json`（OS13/R13 全卡）；两者都含名称、等级、战力、魂、费用、颜色、效果文本
 
 如果路径变了：用 `--node`、`--sim-root` 覆盖；Node 也可用环境变量 `WS_NODE`。

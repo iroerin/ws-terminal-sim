@@ -1,0 +1,612 @@
+{
+  "OS13/R13-026OFR": {
+    "picture": "os13/r13/os13_r13_026ofr.png",
+    "uclimax": "os13-r13/OS13-R13-026OFR.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-028S": {
+    "picture": "os13/r13/os13_r13_028s.png",
+    "uclimax": "os13-r13/OS13-R13-028S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-031": {
+    "picture": "os13/r13/os13_r13_031.png",
+    "uclimax": "os13-r13/OS13-R13-031.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-032S": {
+    "picture": "os13/r13/os13_r13_032s.png",
+    "uclimax": "os13-r13/OS13-R13-032S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-033S": {
+    "picture": "os13/r13/os13_r13_033s.png",
+    "uclimax": "os13-r13/OS13-R13-033S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-038S": {
+    "picture": "os13/r13/os13_r13_038s.png",
+    "uclimax": "os13-r13/OS13-R13-038S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-045S": {
+    "picture": "os13/r13/os13_r13_045s.png",
+    "uclimax": "os13-r13/OS13-R13-045S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-046S": {
+    "picture": "os13/r13/os13_r13_046s.png",
+    "uclimax": "os13-r13/OS13-R13-046S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-050S": {
+    "picture": "os13/r13/os13_r13_050s.png",
+    "uclimax": "os13-r13/OS13-R13-050S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-051OFR": {
+    "picture": "os13/r13/os13_r13_051ofr.png",
+    "uclimax": "os13-r13/OS13-R13-051OFR.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-052OFR": {
+    "picture": "os13/r13/os13_r13_052ofr.png",
+    "uclimax": "os13-r13/OS13-R13-052OFR.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-053OFR": {
+    "picture": "os13/r13/os13_r13_053ofr.png",
+    "uclimax": "os13-r13/OS13-R13-053OFR.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-053SSP": {
+    "picture": "os13/r13/os13_r13_053ssp.png",
+    "uclimax": "os13-r13/OS13-R13-053SSP.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-054S": {
+    "picture": "os13/r13/os13_r13_054s.png",
+    "uclimax": "os13-r13/OS13-R13-054S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-059": {
+    "picture": "os13/r13/os13_r13_059.png",
+    "uclimax": "os13-r13/OS13-R13-059.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-062S": {
+    "picture": "os13/r13/os13_r13_062s.png",
+    "uclimax": "os13-r13/OS13-R13-062S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-070S": {
+    "picture": "os13/r13/os13_r13_070s.png",
+    "uclimax": "os13-r13/OS13-R13-070S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-071S": {
+    "picture": "os13/r13/os13_r13_071s.png",
+    "uclimax": "os13-r13/OS13-R13-071S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-072S": {
+    "picture": "os13/r13/os13_r13_072s.png",
+    "uclimax": "os13-r13/OS13-R13-072S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-073S": {
+    "picture": "os13/r13/os13_r13_073s.png",
+    "uclimax": "os13-r13/OS13-R13-073S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-076OFR": {
+    "picture": "os13/r13/os13_r13_076ofr.png",
+    "uclimax": "os13-r13/OS13-R13-076OFR.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-079": {
+    "picture": "os13/r13/os13_r13_079.png",
+    "uclimax": "os13-r13/OS13-R13-079.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-087S": {
+    "picture": "os13/r13/os13_r13_087s.png",
+    "uclimax": "os13-r13/OS13-R13-087S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS13/R13-P03S": {
+    "picture": "os13/r13/os13_r13_p03s.png",
+    "uclimax": "os13-r13/OS13-R13-P03S.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-039": {
+    "picture": "os14/r14/os14_r14_039.png",
+    "uclimax": "os14-r14/OS14-R14-039.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-070": {
+    "picture": "os14/r14/os14_r14_070.png",
+    "uclimax": "os14-r14/OS14-R14-070.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-075": {
+    "picture": "os14/r14/os14_r14_075.png",
+    "uclimax": "os14-r14/OS14-R14-075.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-076": {
+    "picture": "os14/r14/os14_r14_076.png",
+    "uclimax": "os14-r14/OS14-R14-076.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-098": {
+    "picture": "os14/r14/os14_r14_098.png",
+    "uclimax": "os14-r14/OS14-R14-098.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-001": {
+    "picture": "os14/r14/os14_r14_001.png",
+    "uclimax": "os14-r14/OS14-R14-001.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-002": {
+    "picture": "os14/r14/os14_r14_002.png",
+    "uclimax": "os14-r14/OS14-R14-002.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-003": {
+    "picture": "os14/r14/os14_r14_003.png",
+    "uclimax": "os14-r14/OS14-R14-003.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-004": {
+    "picture": "os14/r14/os14_r14_004.png",
+    "uclimax": "os14-r14/OS14-R14-004.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-005": {
+    "picture": "os14/r14/os14_r14_005.png",
+    "uclimax": "os14-r14/OS14-R14-005.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-006": {
+    "picture": "os14/r14/os14_r14_006.png",
+    "uclimax": "os14-r14/OS14-R14-006.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-007": {
+    "picture": "os14/r14/os14_r14_007.png",
+    "uclimax": "os14-r14/OS14-R14-007.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-008": {
+    "picture": "os14/r14/os14_r14_008.png",
+    "uclimax": "os14-r14/OS14-R14-008.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-009": {
+    "picture": "os14/r14/os14_r14_009.png",
+    "uclimax": "os14-r14/OS14-R14-009.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-010": {
+    "picture": "os14/r14/os14_r14_010.png",
+    "uclimax": "os14-r14/OS14-R14-010.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-011": {
+    "picture": "os14/r14/os14_r14_011.png",
+    "uclimax": "os14-r14/OS14-R14-011.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-012": {
+    "picture": "os14/r14/os14_r14_012.png",
+    "uclimax": "os14-r14/OS14-R14-012.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-013": {
+    "picture": "os14/r14/os14_r14_013.png",
+    "uclimax": "os14-r14/OS14-R14-013.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-014": {
+    "picture": "os14/r14/os14_r14_014.png",
+    "uclimax": "os14-r14/OS14-R14-014.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-015": {
+    "picture": "os14/r14/os14_r14_015.png",
+    "uclimax": "os14-r14/OS14-R14-015.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-016": {
+    "picture": "os14/r14/os14_r14_016.png",
+    "uclimax": "os14-r14/OS14-R14-016.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-017": {
+    "picture": "os14/r14/os14_r14_017.png",
+    "uclimax": "os14-r14/OS14-R14-017.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-018": {
+    "picture": "os14/r14/os14_r14_018.png",
+    "uclimax": "os14-r14/OS14-R14-018.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-019": {
+    "picture": "os14/r14/os14_r14_019.png",
+    "uclimax": "os14-r14/OS14-R14-019.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-020": {
+    "picture": "os14/r14/os14_r14_020.png",
+    "uclimax": "os14-r14/OS14-R14-020.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-021": {
+    "picture": "os14/r14/os14_r14_021.png",
+    "uclimax": "os14-r14/OS14-R14-021.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-022": {
+    "picture": "os14/r14/os14_r14_022.png",
+    "uclimax": "os14-r14/OS14-R14-022.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-023": {
+    "picture": "os14/r14/os14_r14_023.png",
+    "uclimax": "os14-r14/OS14-R14-023.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-024": {
+    "picture": "os14/r14/os14_r14_024.png",
+    "uclimax": "os14-r14/OS14-R14-024.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-025": {
+    "picture": "os14/r14/os14_r14_025.png",
+    "uclimax": "os14-r14/OS14-R14-025.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-026": {
+    "picture": "os14/r14/os14_r14_026.png",
+    "uclimax": "os14-r14/OS14-R14-026.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-027": {
+    "picture": "os14/r14/os14_r14_027.png",
+    "uclimax": "os14-r14/OS14-R14-027.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-028": {
+    "picture": "os14/r14/os14_r14_028.png",
+    "uclimax": "os14-r14/OS14-R14-028.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-029": {
+    "picture": "os14/r14/os14_r14_029.png",
+    "uclimax": "os14-r14/OS14-R14-029.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-030": {
+    "picture": "os14/r14/os14_r14_030.png",
+    "uclimax": "os14-r14/OS14-R14-030.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-031": {
+    "picture": "os14/r14/os14_r14_031.png",
+    "uclimax": "os14-r14/OS14-R14-031.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-032": {
+    "picture": "os14/r14/os14_r14_032.png",
+    "uclimax": "os14-r14/OS14-R14-032.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-033": {
+    "picture": "os14/r14/os14_r14_033.png",
+    "uclimax": "os14-r14/OS14-R14-033.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-034": {
+    "picture": "os14/r14/os14_r14_034.png",
+    "uclimax": "os14-r14/OS14-R14-034.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-035": {
+    "picture": "os14/r14/os14_r14_035.png",
+    "uclimax": "os14-r14/OS14-R14-035.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-036": {
+    "picture": "os14/r14/os14_r14_036.png",
+    "uclimax": "os14-r14/OS14-R14-036.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-037": {
+    "picture": "os14/r14/os14_r14_037.png",
+    "uclimax": "os14-r14/OS14-R14-037.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-038": {
+    "picture": "os14/r14/os14_r14_038.png",
+    "uclimax": "os14-r14/OS14-R14-038.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-040": {
+    "picture": "os14/r14/os14_r14_040.png",
+    "uclimax": "os14-r14/OS14-R14-040.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-041": {
+    "picture": "os14/r14/os14_r14_041.png",
+    "uclimax": "os14-r14/OS14-R14-041.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-042": {
+    "picture": "os14/r14/os14_r14_042.png",
+    "uclimax": "os14-r14/OS14-R14-042.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-043": {
+    "picture": "os14/r14/os14_r14_043.png",
+    "uclimax": "os14-r14/OS14-R14-043.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-044": {
+    "picture": "os14/r14/os14_r14_044.png",
+    "uclimax": "os14-r14/OS14-R14-044.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-045": {
+    "picture": "os14/r14/os14_r14_045.png",
+    "uclimax": "os14-r14/OS14-R14-045.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-046": {
+    "picture": "os14/r14/os14_r14_046.png",
+    "uclimax": "os14-r14/OS14-R14-046.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-047": {
+    "picture": "os14/r14/os14_r14_047.png",
+    "uclimax": "os14-r14/OS14-R14-047.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-048": {
+    "picture": "os14/r14/os14_r14_048.png",
+    "uclimax": "os14-r14/OS14-R14-048.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-049": {
+    "picture": "os14/r14/os14_r14_049.png",
+    "uclimax": "os14-r14/OS14-R14-049.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-050": {
+    "picture": "os14/r14/os14_r14_050.png",
+    "uclimax": "os14-r14/OS14-R14-050.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-051": {
+    "picture": "os14/r14/os14_r14_051.png",
+    "uclimax": "os14-r14/OS14-R14-051.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-052": {
+    "picture": "os14/r14/os14_r14_052.png",
+    "uclimax": "os14-r14/OS14-R14-052.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-053": {
+    "picture": "os14/r14/os14_r14_053.png",
+    "uclimax": "os14-r14/OS14-R14-053.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-054": {
+    "picture": "os14/r14/os14_r14_054.png",
+    "uclimax": "os14-r14/OS14-R14-054.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-055": {
+    "picture": "os14/r14/os14_r14_055.png",
+    "uclimax": "os14-r14/OS14-R14-055.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-056": {
+    "picture": "os14/r14/os14_r14_056.png",
+    "uclimax": "os14-r14/OS14-R14-056.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-057": {
+    "picture": "os14/r14/os14_r14_057.png",
+    "uclimax": "os14-r14/OS14-R14-057.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-058": {
+    "picture": "os14/r14/os14_r14_058.png",
+    "uclimax": "os14-r14/OS14-R14-058.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-059": {
+    "picture": "os14/r14/os14_r14_059.png",
+    "uclimax": "os14-r14/OS14-R14-059.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-060": {
+    "picture": "os14/r14/os14_r14_060.png",
+    "uclimax": "os14-r14/OS14-R14-060.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-061": {
+    "picture": "os14/r14/os14_r14_061.png",
+    "uclimax": "os14-r14/OS14-R14-061.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-062": {
+    "picture": "os14/r14/os14_r14_062.png",
+    "uclimax": "os14-r14/OS14-R14-062.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-063": {
+    "picture": "os14/r14/os14_r14_063.png",
+    "uclimax": "os14-r14/OS14-R14-063.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-064": {
+    "picture": "os14/r14/os14_r14_064.png",
+    "uclimax": "os14-r14/OS14-R14-064.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-065": {
+    "picture": "os14/r14/os14_r14_065.png",
+    "uclimax": "os14-r14/OS14-R14-065.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-066": {
+    "picture": "os14/r14/os14_r14_066.png",
+    "uclimax": "os14-r14/OS14-R14-066.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-067": {
+    "picture": "os14/r14/os14_r14_067.png",
+    "uclimax": "os14-r14/OS14-R14-067.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-068": {
+    "picture": "os14/r14/os14_r14_068.png",
+    "uclimax": "os14-r14/OS14-R14-068.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-069": {
+    "picture": "os14/r14/os14_r14_069.png",
+    "uclimax": "os14-r14/OS14-R14-069.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-071": {
+    "picture": "os14/r14/os14_r14_071.png",
+    "uclimax": "os14-r14/OS14-R14-071.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-072": {
+    "picture": "os14/r14/os14_r14_072.png",
+    "uclimax": "os14-r14/OS14-R14-072.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-073": {
+    "picture": "os14/r14/os14_r14_073.png",
+    "uclimax": "os14-r14/OS14-R14-073.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-074": {
+    "picture": "os14/r14/os14_r14_074.png",
+    "uclimax": "os14-r14/OS14-R14-074.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-077": {
+    "picture": "os14/r14/os14_r14_077.png",
+    "uclimax": "os14-r14/OS14-R14-077.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-078": {
+    "picture": "os14/r14/os14_r14_078.png",
+    "uclimax": "os14-r14/OS14-R14-078.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-079": {
+    "picture": "os14/r14/os14_r14_079.png",
+    "uclimax": "os14-r14/OS14-R14-079.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-080": {
+    "picture": "os14/r14/os14_r14_080.png",
+    "uclimax": "os14-r14/OS14-R14-080.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-081": {
+    "picture": "os14/r14/os14_r14_081.png",
+    "uclimax": "os14-r14/OS14-R14-081.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-082": {
+    "picture": "os14/r14/os14_r14_082.png",
+    "uclimax": "os14-r14/OS14-R14-082.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-083": {
+    "picture": "os14/r14/os14_r14_083.png",
+    "uclimax": "os14-r14/OS14-R14-083.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-084": {
+    "picture": "os14/r14/os14_r14_084.png",
+    "uclimax": "os14-r14/OS14-R14-084.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-085": {
+    "picture": "os14/r14/os14_r14_085.png",
+    "uclimax": "os14-r14/OS14-R14-085.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-086": {
+    "picture": "os14/r14/os14_r14_086.png",
+    "uclimax": "os14-r14/OS14-R14-086.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-087": {
+    "picture": "os14/r14/os14_r14_087.png",
+    "uclimax": "os14-r14/OS14-R14-087.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-088": {
+    "picture": "os14/r14/os14_r14_088.png",
+    "uclimax": "os14-r14/OS14-R14-088.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-089": {
+    "picture": "os14/r14/os14_r14_089.png",
+    "uclimax": "os14-r14/OS14-R14-089.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-090": {
+    "picture": "os14/r14/os14_r14_090.png",
+    "uclimax": "os14-r14/OS14-R14-090.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-091": {
+    "picture": "os14/r14/os14_r14_091.png",
+    "uclimax": "os14-r14/OS14-R14-091.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-092": {
+    "picture": "os14/r14/os14_r14_092.png",
+    "uclimax": "os14-r14/OS14-R14-092.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-093": {
+    "picture": "os14/r14/os14_r14_093.png",
+    "uclimax": "os14-r14/OS14-R14-093.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-094": {
+    "picture": "os14/r14/os14_r14_094.png",
+    "uclimax": "os14-r14/OS14-R14-094.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-096": {
+    "picture": "os14/r14/os14_r14_096.png",
+    "uclimax": "os14-r14/OS14-R14-096.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-097": {
+    "picture": "os14/r14/os14_r14_097.png",
+    "uclimax": "os14-r14/OS14-R14-097.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  },
+  "OS14/R14-100": {
+    "picture": "os14/r14/os14_r14_100.png",
+    "uclimax": "os14-r14/OS14-R14-100.webp",
+    "image_source": "U-CLIMAX/ws-image-data; original artwork: ws-rose.com"
+  }
+}
